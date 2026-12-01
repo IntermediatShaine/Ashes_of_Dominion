@@ -9,7 +9,8 @@ extends RefCounted
 ## Write protocol (never modifies the only known-good file in place):
 ##   1. serialize; write to .tmp; flush; close
 ##   2. read .tmp back and fully validate it (catches partial/corrupt writes)
-##   3. if save.json exists: delete old .bak, rename save.json -> .bak
+##   3. rotate a validated primary into .bak; discard an invalid primary
+##      without replacing an existing backup
 ##   4. rename .tmp -> save.json; verify save.json exists; fall back to copy
 ##      if the rename fails (Windows can refuse renames while a file is open
 ##      by another process, so rename success is checked, not assumed)
@@ -78,17 +79,24 @@ func write(slot: int, save: SaveGame) -> OpResult:
 		DirAccess.remove_absolute(tmp)
 		return OpResult.failure("Temp save failed verification: " + check.error)
 
-	# 3. rotate previous known-good into backup
+	# 3. Rotate only a validated primary. A corrupt primary must never
+	# replace a potentially recoverable backup.
 	var primary := primary_path(slot)
 	var backup := backup_path(slot)
 	if FileAccess.file_exists(primary):
-		if FileAccess.file_exists(backup):
-			var rm := DirAccess.remove_absolute(backup)
-			if rm != OK:
-				return OpResult.failure("Cannot remove old backup (%s)" % error_string(rm))
-		var rot := DirAccess.rename_absolute(primary, backup)
-		if rot != OK or not FileAccess.file_exists(backup):
-			return OpResult.failure("Cannot rotate previous save into backup (%s)" % error_string(rot))
+		var previous := _read_and_validate(primary)
+		if previous.ok:
+			if FileAccess.file_exists(backup):
+				var rm := DirAccess.remove_absolute(backup)
+				if rm != OK:
+					return OpResult.failure("Cannot remove old backup (%s)" % error_string(rm))
+			var rot := DirAccess.rename_absolute(primary, backup)
+			if rot != OK or not FileAccess.file_exists(backup):
+				return OpResult.failure("Cannot rotate previous save into backup (%s)" % error_string(rot))
+		else:
+			var discard := DirAccess.remove_absolute(primary)
+			if discard != OK:
+				return OpResult.failure("Cannot remove invalid primary (%s)" % error_string(discard))
 
 	# 4. promote temp
 	var promote := DirAccess.rename_absolute(tmp, primary)
