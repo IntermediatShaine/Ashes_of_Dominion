@@ -87,6 +87,13 @@ func test_recovery_from_corrupted_latest_with_valid_backup() -> void:
 	save.universe.current_day = 9
 	assert_ok(repo.write(1, save))
 	assert_eq((repo.load_slot(1).value as SaveGame).universe.current_day, 9)
+	# The recovered backup must remain valid after the successful rewrite.
+	# A second primary corruption must not destroy the last known-good state.
+	TestCase.write_text(repo.primary_path(1), "{ corrupt again")
+	var recovered_again := repo.load_slot(1)
+	assert_ok(recovered_again, "rewrite must preserve the valid backup")
+	if recovered_again.ok:
+		assert_eq((recovered_again.value as SaveGame).universe.current_day, 7)
 
 
 func test_recovery_from_orphaned_temp_file() -> void:
