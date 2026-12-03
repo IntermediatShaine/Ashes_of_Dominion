@@ -8,6 +8,12 @@ Significant development changes to **Ashes of Dominion** are recorded here. Do n
 
 ## Unreleased
 
+### Added — 2026-12-03 (`art/main-village-pixellab-map`, art import only)
+- **Main village ground map (PixelLab Godot export).** `game/assets/pixellab/maps/main_village/`:
+  the Stage 1 village ground as a scene that builds a native `TileMapLayer` (16 px tiles) from
+  PixelLab's manifest and tilesets — square, roads, river, farmland, forest floor, scorched and
+  dry patches; no buildings or props. Covered by two new tests. **Not used by any game scene yet.**
+
 ### Added — 2026-11-05 (`feature/stage1-village-foundation`, Stage 1: village architecture and foundation)
 - **Walkable village.** Home is now a three-quarter top-down map you walk around: Village
   Hearth, Shelter, Workshop, Stockpile and Watchpost (ruins until rebuilt), four free building

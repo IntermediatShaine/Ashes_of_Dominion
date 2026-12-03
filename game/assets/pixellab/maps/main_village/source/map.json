@@ -1,0 +1,236 @@
+{
+  "version": "1.0.0",
+  "name": "Ashes of Dominion - Main Village (Stage 1)",
+  "exportDate": "2026-12-03T19:19:43.843978Z",
+  "engine": "pixellab-map-editor",
+  "mapConfig": {
+    "tileSize": 16,
+    "dimensions": {
+      "width": 128,
+      "height": 128,
+      "pixelWidth": 2048,
+      "pixelHeight": 2048
+    },
+    "boundingBox": {
+      "maxX": 127,
+      "maxY": 127,
+      "minX": 0,
+      "minY": 0
+    }
+  },
+  "terrains": [
+    {
+      "id": 1,
+      "name": "worn packed dirt road, earthy brown, scattered small stones and faint wheel ruts, dark medieval fantasy, muted desaturated",
+      "color": "#4a9eff",
+      "baseTileId": "280b2c7d-f640-4e1b-8103-7606a8e9abcb",
+      "walkable": true
+    },
+    {
+      "id": 2,
+      "name": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "color": "#7dd87d",
+      "baseTileId": "7e33477a-760a-4972-9b28-2379342c66e8",
+      "walkable": true
+    },
+    {
+      "id": 3,
+      "name": "wet mud with gravel and small stones, dark earthy brown, dark medieval fantasy, muted",
+      "color": "#ffd93d",
+      "baseTileId": "d4117fe0-0fea-4dcc-81fe-fd429ecc5acd",
+      "walkable": true
+    },
+    {
+      "id": 4,
+      "name": "scorched burnt earth, black charcoal ash and grey cinders, dark medieval fantasy, muted",
+      "color": "#ff6b6b",
+      "baseTileId": "e1c26cdd-15d7-4991-b7cf-9c4644733de3",
+      "walkable": true
+    },
+    {
+      "id": 5,
+      "name": "plowed farmland soil, dark brown furrows in rows, neglected with a few weeds, dark medieval fantasy, muted",
+      "color": "#c56cf0",
+      "baseTileId": "e2ca7cea-27f2-43eb-91f2-895911326df1",
+      "walkable": true
+    },
+    {
+      "id": 6,
+      "name": "dry dead trampled grass, yellowed olive and beige with bare dirt patches, dark medieval fantasy, muted",
+      "color": "#48dbfb",
+      "baseTileId": "afd49433-45e9-4173-a529-69a5ccb46201",
+      "walkable": true
+    },
+    {
+      "id": 7,
+      "name": "dark shaded forest floor, moss, fallen leaves, pine needles and roots, deep muted green-brown, dark medieval fantasy",
+      "color": "#ff9ff3",
+      "baseTileId": "e2b8d1fa-38ba-46b4-87b8-b447b56396bd",
+      "walkable": true
+    },
+    {
+      "id": 8,
+      "name": "river water, muted deep blue with subtle ripples, dark medieval fantasy",
+      "color": "#54a0ff",
+      "baseTileId": "24cef225-4583-48e3-a8a1-bf96cc923ec6",
+      "walkable": false
+    },
+    {
+      "id": 9,
+      "name": "damaged old cobblestone paving, cracked weathered grey stones with dirt and moss in the gaps, dark medieval fantasy, muted",
+      "color": "#5f27cd",
+      "baseTileId": "79bd2a28-785b-462f-936c-df9502680cd1",
+      "walkable": true
+    }
+  ],
+  "tilesets": [
+    {
+      "id": "17224806-0e44-4743-998e-ea9b9bafe225",
+      "filename": "worn packed dirt road, earthy brown, scattered small stones and faint wheel ruts, dark medi-51bc67e1.png",
+      "lowerTerrain": "worn packed dirt road, earthy brown, scattered small stones and faint wheel ruts, dark medieval fantasy, muted desaturated",
+      "upperTerrain": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "lowerTerrainId": 1,
+      "upperTerrainId": 2,
+      "transitionSize": 0,
+      "transitionDescription": "",
+      "tileSize": 16,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "low top-down",
+      "metadataFilename": "17224806-0e44-4743-998e-ea9b9bafe225.json"
+    },
+    {
+      "id": "079b9f94-05b5-4207-bdde-25d7b98eb8de",
+      "filename": "wet mud with gravel and small stones, dark earthy brown, dark medieval fantasy, muted-natur-5d1fd136.png",
+      "lowerTerrain": "wet mud with gravel and small stones, dark earthy brown, dark medieval fantasy, muted",
+      "upperTerrain": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "lowerTerrainId": 3,
+      "upperTerrainId": 2,
+      "transitionSize": 0,
+      "transitionDescription": "",
+      "tileSize": 16,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "low top-down",
+      "metadataFilename": "079b9f94-05b5-4207-bdde-25d7b98eb8de.json"
+    },
+    {
+      "id": "77a22ae7-7f82-4c77-8a38-2b6a3cad78ec",
+      "filename": "scorched burnt earth, black charcoal ash and grey cinders, dark medieval fantasy, muted-nat-cfa9542b.png",
+      "lowerTerrain": "scorched burnt earth, black charcoal ash and grey cinders, dark medieval fantasy, muted",
+      "upperTerrain": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "lowerTerrainId": 4,
+      "upperTerrainId": 2,
+      "transitionSize": 0,
+      "transitionDescription": "",
+      "tileSize": 16,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "low top-down",
+      "metadataFilename": "77a22ae7-7f82-4c77-8a38-2b6a3cad78ec.json"
+    },
+    {
+      "id": "24531b38-ecb6-4b1d-a39c-117433cc10de",
+      "filename": "plowed farmland soil, dark brown furrows in rows, neglected with a few weeds, dark medieval-8eaf4205.png",
+      "lowerTerrain": "plowed farmland soil, dark brown furrows in rows, neglected with a few weeds, dark medieval fantasy, muted",
+      "upperTerrain": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "lowerTerrainId": 5,
+      "upperTerrainId": 2,
+      "transitionSize": 0,
+      "transitionDescription": "",
+      "tileSize": 16,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "low top-down",
+      "metadataFilename": "24531b38-ecb6-4b1d-a39c-117433cc10de.json"
+    },
+    {
+      "id": "068be8eb-1907-4d9a-8159-88bbb2833256",
+      "filename": "dry dead trampled grass, yellowed olive and beige with bare dirt patches, dark medieval fan-8cf4adf6.png",
+      "lowerTerrain": "dry dead trampled grass, yellowed olive and beige with bare dirt patches, dark medieval fantasy, muted",
+      "upperTerrain": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "lowerTerrainId": 6,
+      "upperTerrainId": 2,
+      "transitionSize": 0,
+      "transitionDescription": "",
+      "tileSize": 16,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "low top-down",
+      "metadataFilename": "068be8eb-1907-4d9a-8159-88bbb2833256.json"
+    },
+    {
+      "id": "3a2afa01-eb66-43d7-be51-ad6ff8316a73",
+      "filename": "dark shaded forest floor, moss, fallen leaves, pine needles and roots, deep muted green-bro-fd281b78.png",
+      "lowerTerrain": "dark shaded forest floor, moss, fallen leaves, pine needles and roots, deep muted green-brown, dark medieval fantasy",
+      "upperTerrain": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "lowerTerrainId": 7,
+      "upperTerrainId": 2,
+      "transitionSize": 0,
+      "transitionDescription": "",
+      "tileSize": 16,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "low top-down",
+      "metadataFilename": "3a2afa01-eb66-43d7-be51-ad6ff8316a73.json"
+    },
+    {
+      "id": "a81c204e-01fc-4dac-ad4b-b8f6a42b4bee",
+      "filename": "river water, muted deep blue with subtle ripples, dark medieval fantasy-natural meadow gras-89a8c133.png",
+      "lowerTerrain": "river water, muted deep blue with subtle ripples, dark medieval fantasy",
+      "upperTerrain": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "lowerTerrainId": 8,
+      "upperTerrainId": 2,
+      "transitionSize": 0.25,
+      "transitionDescription": "muddy riverbank with shallow water, small pebbles and reeds",
+      "tileSize": 16,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "low top-down",
+      "metadataFilename": "a81c204e-01fc-4dac-ad4b-b8f6a42b4bee.json"
+    },
+    {
+      "id": "09db2e8b-3b78-4c17-97bd-2e7be8a5d015",
+      "filename": "damaged old cobblestone paving, cracked weathered grey stones with dirt and moss in the gap-a33e3060.png",
+      "lowerTerrain": "damaged old cobblestone paving, cracked weathered grey stones with dirt and moss in the gaps, dark medieval fantasy, muted",
+      "upperTerrain": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "lowerTerrainId": 9,
+      "upperTerrainId": 2,
+      "transitionSize": 0,
+      "transitionDescription": "",
+      "tileSize": 16,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "low top-down",
+      "metadataFilename": "09db2e8b-3b78-4c17-97bd-2e7be8a5d015.json"
+    },
+    {
+      "id": "8a0588bf-d19a-4fa6-ad88-e13b339011a7",
+      "filename": "worn packed dirt road, earthy brown, scattered small stones and faint wheel ruts, dark medi-19855315.png",
+      "lowerTerrain": "worn packed dirt road, earthy brown, scattered small stones and faint wheel ruts, dark medieval fantasy, muted desaturated",
+      "upperTerrain": "damaged old cobblestone paving, cracked weathered grey stones with dirt and moss in the gaps, dark medieval fantasy, muted",
+      "lowerTerrainId": 1,
+      "upperTerrainId": 9,
+      "transitionSize": 0,
+      "transitionDescription": "",
+      "tileSize": 16,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "low top-down",
+      "metadataFilename": "8a0588bf-d19a-4fa6-ad88-e13b339011a7.json"
+    }
+  ],
+  "overlays": [],
+  "background": null,
+  "mapId": "f6d439a9-b9ac-41d4-8684-0b9a2ee9700d",
+  "walkableTerrainIds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+  ]
+}

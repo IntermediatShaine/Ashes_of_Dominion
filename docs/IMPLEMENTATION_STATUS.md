@@ -1,5 +1,46 @@
 # Implementation status
 
+
+## Latest evidence — PixelLab main village ground map (art import only), 2026-12-03
+
+Branch `art/main-village-pixellab-map`. **Art, data and one test only: no gameplay script, game
+scene, save-schema or RNG change, and nothing in the game uses the map yet.**
+
+Added under `game/assets/pixellab/maps/main_village/` — PixelLab's own Godot export of the
+Stage 1 (devastated) main village **ground**, supplied by the owner as a ZIP:
+- `main_village_map.tscn` + `pixellab_map_builder.gd` — opening the scene builds one native
+  `TileMapLayer` (16 px tiles, Godot terrain data) from `engine-map.json`.
+- `engine-map.json` — the export manifest (tile placements, nine terrains, ten tileset layers).
+- `source/` — PixelLab's source bundle: tileset sheets and metadata, terrain and transition maps.
+- `PIXELLAB_EXPORT_README.md` — PixelLab's README for the export.
+
+Changes made to the export so it can live inside `game/`: every `res://pixellab/...` path was
+rewritten to `res://assets/pixellab/maps/main_village/...` (manifest, script, scene). Left out:
+the export's own `project.godot` and its `PixelLab Stack Paint` editor add-on (only needed for
+stacked/projected maps; enabling it would change project settings).
+
+Tile sizes (owner decision, 2026-12-03): **POI maps such as the village use 16×16 px tiles; the
+world map uses 32×32 px.**
+
+Checks run on Linux with official Godot `4.5.1.stable.official.f62fdbde1`, from `game/`:
+
+| Executed check | Observed result |
+| --- | --- |
+| `bash run_tests.sh <godot>` before changes (main `77b91f3`) | import passed; **159 tests, 0 failed** |
+| `bash run_tests.sh <godot>` after changes | import passed; **161 tests, 0 failed** (2 new in `integration/test_main_village_map.gd`) |
+| `bash tools/verify.sh smoke <godot>` | passed |
+| `bash check_relaunch.sh <godot>` | passed |
+
+**Not done / not verified:**
+- The map was not looked at on screen (headless checks only). The test confirms the scene builds
+  a `TileMapLayer` with all 16,129 exported tiles and that every tileset image exists.
+- The export draws **127×127 tiles**, not 128×128 (PixelLab draws tiles between its 128×128 grid
+  points). Ground only: no buildings, trees, props or bridge.
+- The walkable village still uses its placeholder ground and its own layout
+  (`data/village/village_layouts.json`); wiring this map in is a separate change.
+- Not tried in an exported build (the manifest is a 9 MB `.json` read at run time).
+- The repository grows by about 17 MB, mostly PixelLab JSON.
+
 ## Gameplay-first slice 1 — 2026-12-01 (pending engine verification)
 
 Branch `chatgpt/gameplay-first-combat-safety`, based on `main` `402bdc8`. The player controller now rejects direct melee attacks when dead or on a peaceful map and cancels an active attack before the next hitbox sweep if either condition changes. The existing dead-player test now checks the attack entry point; two new physics regression tests cover peaceful maps and death during an active swing. No save schema, RNG, content balance, or art changes. Source reviewed; engine checks **not run** in this session (Godot unavailable and direct Git clone unavailable). Require Windows/Linux CI import, full test suite, smoke and relaunch before merging. Human combat feel remains unverified.
