@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 — Gameplay-first slice (unverified)
+
+- Guard player attacks against defeat and peaceful maps, cancel invalid active swings, and add physics regression coverage. Pending Godot CI; no release claim.
+
 Significant development changes to **Ashes of Dominion** are recorded here. Do not claim planned mechanics as released features.
 
 ## Unreleased

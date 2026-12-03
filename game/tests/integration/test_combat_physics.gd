@@ -131,6 +131,10 @@ func test_dead_player_takes_no_damage_and_cannot_swing() -> void:
 	assert_eq(n["died"], 1)
 	assert_eq(player.take_hit(5, null), 0, "no damage to the dead")
 	assert_eq(player.combatant.health, 0)
+	player.attacked.connect(func(): n["swings"] = n.get("swings", 0) + 1)
+	player._try_attack()
+	assert_eq(n.get("swings", 0), 0, "dead player cannot start a swing")
+	assert_false(player._hitbox.monitoring, "dead player cannot arm the hitbox")
 	# A dead controller stops moving even if input is enabled: the alive check
 	# in _physics_process runs before any Input polling.
 	player.input_enabled = true
@@ -141,3 +145,32 @@ func test_dead_player_takes_no_damage_and_cannot_swing() -> void:
 	Input.action_release("move_right")
 	assert_eq(player.velocity, Vector2.ZERO)
 	assert_true(absf(player.position.x - x) < 0.01, "dead player does not move")
+
+
+func test_peaceful_map_blocks_direct_attack() -> void:
+	var player := _spawn_player(Vector2(400, 400))
+	await tree.physics_frame
+	player.combat_enabled = false
+	var n := {"swings": 0}
+	player.attacked.connect(func(): n["swings"] += 1)
+	player._try_attack()
+	assert_eq(n["swings"], 0, "peaceful map blocks direct attack calls")
+	assert_false(player._hitbox.monitoring)
+	player.combat_enabled = true
+	player._try_attack()
+	assert_eq(n["swings"], 1, "combat resumes when permitted")
+
+
+func test_death_cancels_active_swing_before_damage() -> void:
+	var player := _spawn_player(Vector2(400, 400))
+	var target := _spawn_enemy("marauder", Vector2(430, 400))
+	await tree.physics_frame
+	player.facing = Vector2(1, 0)
+	player._try_attack()
+	assert_true(player._hitbox.monitoring)
+	player.combatant.apply_damage(9999)
+	for i in 4:
+		await tree.physics_frame
+	assert_false(player._hitbox.monitoring, "death disarms an active swing")
+	assert_eq(player._active_left, 0.0)
+	assert_eq(target.combatant.health, target.combatant.max_health, "no post-death damage")

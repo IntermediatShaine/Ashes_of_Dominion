@@ -121,6 +121,9 @@ func _physics_process(delta: float) -> void:
 	_cooldown_left = maxf(0.0, _cooldown_left - delta)
 	_invuln_left = maxf(0.0, _invuln_left - delta)
 	_flash = maxf(0.0, _flash - delta)
+	if _active_left > 0.0 and (not combatant.is_alive or not combat_enabled):
+		_active_left = 0.0
+		_hitbox.monitoring = false
 	if _active_left > 0.0:
 		_active_left -= delta
 		_sweep_hitbox()
@@ -174,6 +177,8 @@ func _snap8(v: Vector2) -> Vector2:
 
 
 func _try_attack() -> void:
+	if not combatant.is_alive or not combat_enabled:
+		return
 	if _cooldown_left > 0.0 or _active_left > 0.0:
 		return
 	_cooldown_left = _attack_cooldown

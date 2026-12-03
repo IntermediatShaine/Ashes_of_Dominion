@@ -1,5 +1,11 @@
 # AI collaboration handoff
 
+## Gameplay-first slice 1 — 2026-12-01 (pending engine verification)
+
+Branch `chatgpt/gameplay-first-combat-safety`, based on `main` `402bdc8`. The player controller now rejects direct melee attacks when dead or on a peaceful map and cancels an active attack before the next hitbox sweep if either condition changes. The existing dead-player test now checks the attack entry point; two new physics regression tests cover peaceful maps and death during an active swing. No save schema, RNG, content balance, or art changes. Source reviewed; engine checks **not run** in this session (Godot unavailable and direct Git clone unavailable). Require Windows/Linux CI import, full test suite, smoke and relaunch before merging. Human combat feel remains unverified.
+
+Next: complete the Windows manual baseline, then implement one bounded combat/progression slice at a time. See [Gameplay-first roadmap](GAMEPLAY_FIRST_ROADMAP.md).
+
 ## Latest handoff — Stage 2, 2026-11-05
 
 Codex branch `codex/stage2-village-gameplay` builds on Claude's Stage 1 at

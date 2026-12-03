@@ -54,10 +54,10 @@ noted above; all other historical limitations remain unless the Stage 2
 - **Combat tuning values are guesses.** The enemy FSM and the hitbox sweep are now automated-tested
   (`tests/integration/test_enemy_fsm.gd`, `test_combat_physics.gd`), but detect radii, windups,
   reach and cooldowns in `data/enemies.json` / `data/balance.json` have never been felt by a player.
-- **A dead protagonist can still start a swing programmatically.** `_try_attack()` does not check
-  `combatant.is_alive`; in play this cannot happen because `_physics_process` stops polling input
-  once dead and the exploration scene disables input on death. Harmless today; worth a guard when
-  attacks get more entry points (abilities, companions).
+- **Dead/peaceful-map attack guard (2026-12-01):** source fix and regression tests on
+  `chatgpt/gameplay-first-combat-safety`; pending engine verification. Direct attack initiation
+  is rejected and an active swing is cancelled before the next sweep if the player dies or
+  combat becomes disabled.
 - **Mist preview corrected (issue #3).** Uncharted and partly charted selections draw a straight
   dashed origin-to-destination indication; only charted edges retain their actual geometry.
   Four renderer integration tests cover hidden-waypoint movement, partial discovery, charted /
