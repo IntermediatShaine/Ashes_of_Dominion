@@ -1,0 +1,257 @@
+{
+	"_comment": "Main village (Stage 1, devastated) ground map made in PixelLab. `ground_texture` is the whole 128x128-tile ground as one image. `rows` is a per-tile terrain grid DERIVED FROM THE IMAGE BY COLOUR (dominant terrain per 16 px tile; tiles on a border take the nearer neighbour) - a convenience for collision/navigation prototyping, not PixelLab's own data. Nothing in the game reads this file yet.",
+	"format_version": 1,
+	"map_id": "main_village",
+	"stage": 1,
+	"tile_size": 16,
+	"width_tiles": 128,
+	"height_tiles": 128,
+	"ground_texture": "res://assets/pixellab/maps/main_village/main_village_ground.png",
+	"ground_visual_id": "terrain.poi.main_village.ground",
+	"source": {
+		"tool": "PixelLab",
+		"pixellab_map_id": "f6d439a9-b9ac-41d4-8684-0b9a2ee9700d",
+		"pixellab_map_name": "Ashes of Dominion - Main Village (Stage 1)",
+		"note": "The PixelLab map is 129x129 corner cells, which draw 128x128 tiles. Objects (buildings, trees, props) are not part of this image."
+	},
+	"legend": {
+		"g": {
+			"terrain": "grass",
+			"walkable": true
+		},
+		"d": {
+			"terrain": "dirt_road",
+			"walkable": true
+		},
+		"c": {
+			"terrain": "cobblestone",
+			"walkable": true
+		},
+		"w": {
+			"terrain": "river_water",
+			"walkable": false
+		},
+		"f": {
+			"terrain": "forest_floor",
+			"walkable": true
+		},
+		"p": {
+			"terrain": "plowed_soil",
+			"walkable": true
+		},
+		"y": {
+			"terrain": "dry_grass",
+			"walkable": true
+		},
+		"s": {
+			"terrain": "scorched_earth",
+			"walkable": true
+		},
+		"m": {
+			"terrain": "mud",
+			"walkable": true
+		}
+	},
+	"landmarks_tiles": {
+		"central_square": {
+			"x": 52,
+			"y": 52,
+			"w": 24,
+			"h": 24
+		},
+		"south_entrance": {
+			"x": 60,
+			"y": 100,
+			"w": 8,
+			"h": 9
+		},
+		"river_crossing": {
+			"x": 110,
+			"y": 61,
+			"w": 13,
+			"h": 7
+		},
+		"farm_fields": [
+			{
+				"x": 80,
+				"y": 24,
+				"w": 10,
+				"h": 8
+			},
+			{
+				"x": 92,
+				"y": 23,
+				"w": 10,
+				"h": 7
+			},
+			{
+				"x": 82,
+				"y": 34,
+				"w": 9,
+				"h": 6
+			},
+			{
+				"x": 93,
+				"y": 33,
+				"w": 9,
+				"h": 7
+			}
+		],
+		"construction_plots": [
+			{
+				"x": 36,
+				"y": 88,
+				"w": 12,
+				"h": 12
+			},
+			{
+				"x": 20,
+				"y": 88,
+				"w": 12,
+				"h": 12
+			},
+			{
+				"x": 70,
+				"y": 88,
+				"w": 12,
+				"h": 12
+			},
+			{
+				"x": 86,
+				"y": 88,
+				"w": 12,
+				"h": 12
+			}
+		]
+	},
+	"rows": [
+		"fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffgggggggggggwwwwwwwggggggggg",
+		"fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffgggggggggggwwwwwwwggggggggg",
+		"ffffffffffffffffffffffffffffffffffffffffffffffggggggggfffffffffffffffffffffffffffffffffffffffffffffffgggggggggggwwwwwwwggggggggg",
+		"ffffffffffffffffffffffffffffffffffffffffffffffgggggggggffffffffffffffffffffffffffffffffffffffffffffffgggggggggggwwwwwwwggggggggg",
+		"ffffffffffffffffffffffffffffffffffffffffffffggggggggggggfffffffffffffffffffffffffffffggggggffffffffffgggggggggggwwwwwwwggggggggg",
+		"ffffffffffffffffffffffffffffffffffffffffffffggggggggggggffffffffffffffffffffffffffffggggggggfffffffffggggggggggwwwwwwwgggggggggg",
+		"ffffffffffffffffffffffffffffffffffffffffffffggggggggggggffffffffffffffffffffffffffffggggggggfffffffffggggggggggwwwwwwwgggggggggg",
+		"ffffffffffffffffffffffffffffffffffffffffffffggggggggggggffffffffffffffffffffffffffffggggggggfffffffffggggggggggwwwwwwwgggggggggg",
+		"fffffffffffffffffffffffffffffffffggfffffffffffgggggggggfffffffffffffffffffffffffffffggggggggfffffffffggggggggggwwwwwwwgggggggggg",
+		"fffffffffffffffffffffffffffffffggggggfffffffffggggggggfffffffffffffffffffffffffffffffggggggffffffffffgggggggggwwwwwwwggggggggggg",
+		"fffffffffffffffffffffffffffffffggddggffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffgggggggggwwwwwwwggggggggggg",
+		"ffffffffffffffffffffffffffffffggddddggfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffgggggggggwwwwwwwggggggggggg",
+		"ffffffffffffffffffffffffffffffggddddggggggggggggggffffffffffffffffffffggggggggggggfffffffffffffffffffgggggggggwwwwwwwggggggggggg",
+		"fffffffffffffffffffffffffffffggdddddggggggggggggggggggggggggggggggggggggggggggggggffffffffffffggggggggggggggggwwwwwwwggggggggggg",
+		"fffffffffggggggggffffffffffffggddddgggggggggggggggggggggggggggggggggggggggggggggggffffffffffffggggggggggggggggwwwwwwwggggggggggg",
+		"fffffffffgggggggggffffffffffggdddddggggggggggggggggggggggggggggggggggggggggggggggggfffffffffffggggggggggggggggwwwwwwwggggggggggg",
+		"fffffffffgggggggggffffffffffggddddggggggggggggggggggggggggggggggggggggggggggggggggggggggfffffgggggggggggggggggwwwwwwwwgggggggggg",
+		"fffffffffgggggggggggfffffffggdddddgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggwwwwwwwgggggggggg",
+		"fffffffffgggggggggggggggggggdddddggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggwwwwwwwgggggggggg",
+		"fffffffffgggggggggggggggggggdddddggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggmmggggwwwwwwwwggggggggg",
+		"fffffffffgggggggggggggggggggddddgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggmmgggggwwwwwwwggggggggg",
+		"fffffffffgggggggggggggggggggddddgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggmmgggggwwwwwwwggggggggg",
+		"fffffffffgggggggggggggggggggddddgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggpppppppppppggmmmgggggwwwwwwwggggggggg",
+		"fffffffffgggggggggggggggggggddddgggggggggggggggggggggggggggggggggggggggggggggggpppppppppppgpppppppppppggmmmgggggwwwwwwwwgggggggg",
+		"fffffffffgggggggggggggggggggddddgggggggggggggggggggggggggggggggggggggggggggggggpppppppppppgpppppppppppggmmgggggggwwwwwwwgggggggg",
+		"fffffffffgggggggggggggggggggddddggsggggggggggggggggggggggggggggggggggggggggggggpppppppppppgpppppppppppggmmgggggggwwwwwwwgggggggg",
+		"fffffffffgggggggggggggggggggddddggssgggggggggggggggggggggggggggggggggggggggggggpppppppppppgpppppppppppggmmgggggggwwwwwwwwggggggg",
+		"fffffffffgggggggggggggggggggddddggssssgggggggggggggggggggggggggggggggggggggggggpppppppppppgpppppppppppggggggggggggwwwwwwwggggggg",
+		"fffffffffgggggggggggggggggggddddggsssssgggggggggyyyyyggggggggggggggggggggggggggpppppppppppgpppppppppppggggggggggggwwwwwwwggggggg",
+		"fffffffffgggggggggggggggggggddddggssssssggggggggyyyyyygggggggggggggggggggggggggpppppppppppgpppppppppppggggggggggggwwwwwwwwgggggg",
+		"fffffffffgggggggggggggggggggddddgggssssssgggggggyyyyyyyggggggggggggggggggggggggpppppppppppggggggggggggggggggggggggwwwwwwwggggggg",
+		"fffffffffgggggggggggggggggggddddgggggssssgggggggyyyyyyyggggggggggggggggggggggggpppppppppppggggggggggggggggggggggggwwwwwwwggggggg",
+		"fffffffffgggggggggggggggggggddddgggggggggggggggggyyyyyygggggggggggggggggggggggggggggggggggggyyyyyyyyyyggggggggggggwwwwwwwggggggg",
+		"fffffffffgggggggggggggggggggdddddgggggggggggggggggyyyyyggggggggggggggggggggggggggppppppppppgyyyyyyyyyyggggggggggggwwwwwwwggggggg",
+		"fffffffffgggggggggggggggggggddddddddddddddddddddgggggggggggggggggggggsgggggggggggppppppppppgyyyyyyyyyygggggggggggwwwwwwwgggggggg",
+		"fffffffffgggggggggggggggggggddddddddddddddddddddgggggggggggggggggggggsssgggggggggppppppppppgyyyyyyyyyygggggggggggwwwwwwwgggggggg",
+		"fffffffffgggggggggggggggggggddddddddddddddddddddgggggggggggggggggggggssssggggggggppppppppppgyyyyyyyyyygggggggggggwwwwwwwgggggggg",
+		"fffffffffgggggggggggggggggggddddddddddddddddddddgggggggggggggggggggggggsssgggggggppppppppppgyyyyyyyyyygggggggggggwwwwwwwgggggggg",
+		"fffffffffgggggggggggggggggggdddddggggggggggggggggggggggggggggggggggggggsssgggggggppppppppppgyyyyyyyyyyggggggggggwwwwwwwggggggggg",
+		"fffffffffgggggggggggggggggggdddddgggggggdyyyyyggggggggggggggggggggggggggsssggggggppppppppppgyyyyyyyyyyggggggggggwwwwwwwggggmmggg",
+		"fffffffffgggggggggggggggggggdddddgggggggdyyyyygggggggggggggggggggggggggssssgggggggggggggggggggggggggggggggggggggwwwwwwwggggmmggg",
+		"fffffffffgggggggggggggggggggdddddggggggggyyyyyggggggggggggggggddddggggggsgggggggggggggggggggggggggggggggggggggggwwwwwwwgggggmggg",
+		"fffffffffggggggggggggggggggggddddggggggggggggggggggggggggggggddddddggggggggggggggggggggggggggggggggggggggggggggwwwwwwwggggggmggg",
+		"fffffffffggggggggggggggggggggddddgggggggggggggggggggggggggggddddddddgggggggggggggggggggggggggggggggggggggggggggwwwwwwwggggggmmgg",
+		"fffffffffggggggggggggggggggggddddgggggggggggggggggggggddddddddddddddddddddggggggggggggggddddddddddddddgggggggggwwwwwwwggggggmmgg",
+		"fffffffffgggggggggggddddddddddddddgggggdddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddgggggggggwwwwwwwgggggggggg",
+		"ffffffffgggggsggggggddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddgggggggggwwwwwwwgggggggggg",
+		"ffffffffgggggsssggggddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddgggggggggwwwwwwwgggggggggg",
+		"ffffffffggggggsssgggddddddddddddddddddddddddddddddddddddddgddddddddddgddddddddddddddddddddddggddddddgggggggggggwwwwwwwgggggggggg",
+		"gffffffgggggggssssggdddddgdddddddddddddddddgggggggggggggggggddddddddgggggggggggggggggggggggggggddddggggggggggggwwwwwwwgggggggggg",
+		"gggggggggggggggsssggdddddggggggggggggggggggggggggggggggggggdddddddddgggggggggggggggggggggggggggddddyyyyygggggggwwwwwwwgggggggggg",
+		"ggggggggggggggssssgggddddggggggggggggggggggggggggggcccccccccddddddddccccccccgggggggggggggggggggddddyyyyyygggggggwwwwwwwggggggggg",
+		"gggggggggggggggsgggggdddddgggggggggggggggggggggggggccccccccccddddddcccccccccgggggggggggggggggggddddyyyyyyyggggggwwwwwwwggggggggg",
+		"ggggggggyyyyyggggggggdddddgggggggggggggggggggggggggccccccccccddddddcccccccccggggggggggggggggggdddddyyyyyyyggggggwwwwwwwggggggggg",
+		"ggggggggyyyyyygggggggddddddgggggddddgggggggggggggggcccccccccccddddccccccccccggggggggggggggggggdddddyyyyyyyggggggwwwwwwwggggggggg",
+		"ggggggggyyyyyyygggggggddddddgddddddddddggggggggggggccccccccccccddcccccccccccggggggggggggggggggdddddgyyyyyyggggggwwwwwwwggggggggg",
+		"ggggggggyyyyyyygggggggddddddddddddddddddgggggggggggcccccccccccccccccccccccccggggggggggggggggggdddddggyyyyygggggggwwwwwwwgggggggg",
+		"gggggggggyyyyyygggggggdddddddddddddddddddddddddddggcccccccccccccccccccccccccggggggggggggggggggddddgggggggggggggggwwwwwwwgggggggg",
+		"ggggggggggyyyyyggggggggddddddddddddddddddddddddddddcccccccccccccccccccccccccggggggggggggggggggddddgggggggggggggggwwwwwwwgggggggg",
+		"ggggggggggggggggggggggggdddddddddddddddddddddddddddcccccccccccccccccccccccccggggggggggggggggggddddgggggggggggggggwwwwwwwgggggggg",
+		"gggggggggggggggggggggggggdddddddddddddddddddddddddddcccccccccccccccccccccccddggggggggggggggggddddddgggggggddddgggwwwwwwwgggddddd",
+		"ggddddddddddggggggggggggddddddddddddddddddddddddddddddccccccccccccccccccccdddddddddddddddddddddddddddddddddddddggwwwwwwwwgdddddd",
+		"dddddddddddddddddgggggdddddddddddddddddddddddddddddddddccccccccccccccccccddddddddddddddddddddddddddddddddddddddggwwwwwwwggdddddd",
+		"ddddddddddddddddddddddddddddddddddddddddddddddddddddddddccccccccccccccccddddddddddddddddddddddddddddddddddddddddgwwwwwwwgddddddd",
+		"ddddddddddddddddddddddddddddddddddddddddddddddddddddddddccccccccccccccccddddddddddddddddddddddddddddddddddddddddgwwwwwwwgddddddd",
+		"ddddddgggddddddddddddddddddddddddddddddddddddddddddddddccccccccccccccccccdddddddddddddddddddddddddddddddddddddddgwwwwwwwggdddddd",
+		"ggggggggggggggddddddddddddddddddddddddddddddddddddddddccccccccccccccccccccdddddddddddddddddddddddddddddddddddddgwwwwwwwgggdddddd",
+		"gggggggggggggggggggggggggdddddddddddddddddddddddddddcccccccccccccccccccccccdddddddddddddddddddddddddddddddddddggwwwwwwwggggddddd",
+		"gggggggggggggggggggggggggddddddddddddddddddddddddddcccccccccccccccccccccccccdgggggggggggggdddddddddgggggggggggggwwwwwwwggggggggg",
+		"ggggggggggggggggggggggggggdddddddddddddddddddddddddcccccccccccccccccccccccccggggggggggggggggggddddggggggggggggggwwwwwwwggggggggg",
+		"gggggggggggggggggggggggggggggdddddddddddddddddddddgcccccccccccccccccccccccccggggggggggggggggggddddgggggggggggggwwwwwwwgggggggggg",
+		"gggggggggggggggggggggggggggggggggggddddddddddddddggcccccccccccccccccccccccccggggggggggggggggggddddgggggmmggggggwwwwwwwgggggggggg",
+		"gffffffgggggggggggggggggggggggggggggdddddddddddddggccccccccccccddcccccccccccggggggggggggggggggddddgggggmmmgggggwwwwwwwgggggggggg",
+		"ffffffffggggggggggggggggggggggggggggddddggddddgggggcccccccccccddddccccccccccggggggggggggggggggddddgggggmmmmggggwwwwwwwgggggggggg",
+		"ffffffffggggggggggggggggggggggggggggddddgggggggggggccccccccccddddddcccccccccggggggggggggggggggddddggggggmmmgggwwwwwwwggggggggggg",
+		"ffffffffggggggggggggggggggggmmmmggggddddgggggggggggcccccccccddddddddccccccccggggggggggggggggggddddgggggggmmgggwwwwwwwggggggggggg",
+		"fffffffffgggggggggggggggggggmmmmmmggddddggggyyyyygggggggggggddddddddggggggggggggggggggggggggggddddggggggggggggwwwwwwwggggggggggg",
+		"fffffffffgggggggggggggggggggggmmmmgdddddggggyyyyyyygggggggggddddddddggggggggggggggggggggggggggddddggggggggggggwwwwwwwggggggggggg",
+		"fffffffffggggggggggggggggggggggggggdddddggggyyyyyyyyggggggggddddddddggggggggggggggggggggggggggddddggggggggggggwwwwwwwggggggggggg",
+		"fffffffffggggggggggggggggggggggggggdddddggggyyyyyyyyggggggggdddddddddggggggggggggggggggggggggdddddggggggggggggwwwwwwwggggggggggg",
+		"fffffffffggggggggggggggggggggggggggddddggggggyyyyyyyggggggggdddddddddddddddgggggggggggddddddddddddggggggggggggwwwwwwwwgggggggggg",
+		"fffffffffggggggggggggggggggggggggggddddggggggggyyyyyggggggggddddddddddddddddddddddddddddddddddddddgggggggggggggwwwwwwwgggggggggg",
+		"fffffffffggggggggggggggggggggggggggddddggggggggggggggggggggdddddddddddddddddddddddddddddddddddddddgggggggggggggwwwwwwwgggggggggg",
+		"fffffffffgggggggggdddddddddddddgggddddddggggggggddddddddddddddddddddddddddddddddddddddddddddddddddggggggmmgggggwwwwwwwwggggggggg",
+		"fffffffffgggggggggdddddddddddddddddddddddddddddddddddddddddddddddddddggdddddddddddddddddddggggggggggggggmmggggggwwwwwwwggggggggg",
+		"gffffffffgggggggggddddddddddddddddddddddddddddddddddddddddddddddddddgggggggggggggddddddgggggggggggggggggmmggggggwwwwwwwggggggggg",
+		"gfffffffffggggggggddddddddddddddddddddddddddddddddddddddddddddddddddggggggggggggggddddggggggggggggggggggmmmgggggwwwwwwwggggggggg",
+		"gfffffffffgggggggggggggggggdddddddddddddddddddddddddgggggggdddddddddggggggggggggggddddggggggggggggggggggmmmgggggwwwwwwwwgggggggg",
+		"gfffffffffggggggggggggggggggggggggggggggggggggggggggggggggggddddddddggggggggggggggddddgggggggggggggggggggmmggggggwwwwwwwgggggggg",
+		"gfffffffffgggggggggggggggggyyyygggggggggggggggggggggggggggggddddddddggggggggggggggddddgyyygggggggggggggggmmggggggwwwwwwwgggggggg",
+		"gfffffffffggggggggggggggyyyyyyyygggyyyyyyyggggggggggggggggggddddddddggyyyyyyggggggddddgyyyyyyggggggggggggmmggggggwwwwwwwwggggggg",
+		"gfffffffffggggggggggyyyyyyyyyyyygggyyyyyyyyyygggggggggggggggddddddddggyyyyyyyyygggddddgyyyyyyyyyygggggggggggggggggwwwwwwwggggggg",
+		"gfffffffffgggggggggyyyyyyyyyyyyygggyyyyyyyyyyyyyggggggggggggddddddddggyyyyyyyyyyygddddgyyyyyyyyyyyggggggggggggggggwwwwwwwggggggg",
+		"gfffffffffgggggggggyyyyyyyyyyyyygggyyyyyyyyyyyyyggggggggggggddddddddggyyyyyyyyyyygddddgyyyyyyyyyyyggggggggggggggggwwwwwwwwgggggg",
+		"gfffffffffgggggggggyyyyyyyyyyyyggggyyyyyyyyyyyyyggggggggggggddddddddggyyyyyyyyyyygddddgyyyyyyyyyyyggggggggggggggggwwwwwwwggggggg",
+		"gfffffffffgggggggggyyyyyyyyggggggggyyyyyyyyyyyyyggggggggggggddddddddggyyyyyyyyyyygddddggggyyyyyyyyggggggggggggggggwwwwwwwggggggg",
+		"gfffffffffggggggggggyyyyggggggggggggggyyyyyyyyyyggggggggggggddddddddggggyyyyyyyyygddddgggggggyyyygggggggggggggggggwwwwwwwggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggyyyyyyyggggggggggggddddddddgggggggyyyyyygddddggggggggggggsgggggggggggggggwwwwwwwggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggggggggggggggddddddddddgggggggggggggddddggggggggggggsssggggggggggggwwwwwwwgggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggggggggggggggddddddddddgggggggggggggddddggggggggggggssssgggggggggggwwwwwwwgggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggggggggggggggddddddddddgggggggggggggggggggggggggggggsssssggggggggggwwwwwwwgggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggggggggggggggddddddddddggggggggggggggggggggggggggggggssssggggggggggwwwwwwwgggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggggggggggggggddddddddddgggggggggggggggggggggggggggggggsgggggggggggwwwwwwwggggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggggggggggggggddddddddddgggggggggggggggggggggggggggggggggggggggggggwwwwwwwggggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggggggggggggggddddddddddgggggggggggggggggggggggggggggggggggggggggggwwwwwwwggggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggggggggggggggddddddddddgggggggggggggggggggggggggggggggggggggggggggwwwwwwwggggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggggggggssggggddddddddddggggggggggggggggggggggggggggggggggggggggggwwwwwwwgggggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggmmmgggssggggddddddddddggggggggggggggggggggggggggggggggggggggggggwwwwwwwgggggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggmmmmgggssgggddddddddddggggggggggggggggggggggggggggggggggggggggggwwwwwwwgggggggggg",
+		"gfffffffffgggggggggggggggggggggggggggggggggggggmmmmggggsgggddddddddddggggggggggggggggggggggggggggggggggggggggggwwwwwwwgggggggggg",
+		"gfffffffffggggggggggggggggggggggggggggyyyyygggggmmmggggsgggddddddddddggmmgggggggggggggyyyyyggggggggggggggggggggwwwwwwwgggggggggg",
+		"gfffffffffggggggggggggggggggggggggggggyyyyyyyygggggggggggggdddddddddgggmmmggggggggggggyyyyyygggggggggggggggggggwwwwwwwgggggggggg",
+		"fffffffffgggggggggggggggggggggggggggggyyyyyyyyyyggggggggggggddddddddgggmmmggggggggggggyyyyyyyygggggggggggggggggwwwwwwwgggggggggg",
+		"fffffffffgggggggggggggggggggggggggggggyyyyyyyyyyggggggggggggdddddddgggggmmmgggggggggggyyyyyyyyyggggggggggggggggwwwwwwwgggggggggg",
+		"fffffffffgggggggggggggggggggggggggggggggyyyyyyyyggggggggggggdddddddggggggggggggggggggggyyyyyyyyggggggggggggggggwwwwwwwgggggggggg",
+		"fffffffffggggggggggggggggggggggggggggggggggyyyyyggggggggggggdddddddggggggggggggggggggggggyyyyyyggggggggggggggggwwwwwwwgggggggggg",
+		"fffffffffggggffgggggggggggggggggggggggggggggggggggggggggggggdddddddgggggggggggggggggggggggyyyyyggggggggggggggggwwwwwwwgggggggggg",
+		"fffffffffgggfffffgggggggggggggggggggggggggggggggggggggggggggdddddddgggyyyyyyyygggggggggggggggggggggggggggggggggwwwwwwwgggggggggg",
+		"fffffffffgggfffffffgggggggggggggggggggggggggggggggggggggggggdddddddgggyyyyyyyyyyggggggggggggggggggggggggggggggggwwwwwwwggggggggg",
+		"fffffffffggggffffffffgggggggggggggggggggggggggggggggggggggggdddddddgggyyyyyyyyyyggggggggggggggggggggggggggggggggwwwwwwwggggggggg",
+		"fffffffffggggggfffffffggggggggggggggggggggggggggggggggggggggdddddddgggggyyyyyyyyggggggggggggggggggggggggggggggggwwwwwwwggggggggg",
+		"fffffffffggggggggfffffggggggggggggggggggggggggggggggggggggggdddddddggggggggyyyyyggggggggggggggggggggggggggggggggwwwwwwwggggggggg",
+		"fffffffffggggggggggffgggggggggggggggggggggggggggggggggggggggdddddddgggggggggggggggggggggggggggggggggggggggggggggwwwwwwwggggggggg",
+		"fffffffffgggggggggggggggggggggggggggggggggggggggggggggggggggdddddddgggggggggggggggggggggggggggggggggggggggggggggwwwwwwwggggggggg",
+		"fffffffffgggggggggggggggggggggggggggggggggggggggggggggggggggdddddddgggggggggggggggggggggggggggggggggggggggggggggwwwwwwwggggggggg",
+		"fffffffffgggggggggggggggggggggggggggggggggggggggggggggggggggdddddddgggggggggggggggggggggggggggggggggggggggggggggwwwwwwwggggggggg",
+		"fffffffffgggggggggggggggggggggggggggggggggggggggggggggggggggdddddddgggggggggggggggggggggggggggggggggggggggggggggwwwwwwwwgggggggg",
+		"fffffffffgggggggggggggggggggggggggggggggggggggggggggggggggggdddddddgggggggggggggggggggggggggggggggggggggggggggggwwwwwwwwgggggggg"
+	]
+}

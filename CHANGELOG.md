@@ -4,6 +4,13 @@ Significant development changes to **Ashes of Dominion** are recorded here. Do n
 
 ## Unreleased
 
+### Added — 2026-12-03 (`art/main-village-ground-map`, art import only)
+- **Main village ground map (PixelLab).** `game/assets/pixellab/maps/main_village/main_village_ground.png`:
+  the Stage 1 village ground as one 2048×2048 image (128×128 tiles of 16 px) — square, roads,
+  river, farmland, forest floor, scorched and dry patches; no buildings or props. Registered as
+  visual id `terrain.poi.main_village.ground`; sizes, landmarks and an approximate per-tile
+  terrain grid are in `game/data/maps/main_village_ground.json`. **Not used by any scene yet.**
+
 ### Added — 2026-11-05 (`feature/stage1-village-foundation`, Stage 1: village architecture and foundation)
 - **Walkable village.** Home is now a three-quarter top-down map you walk around: Village
   Hearth, Shelter, Workshop, Stockpile and Watchpost (ruins until rebuilt), four free building

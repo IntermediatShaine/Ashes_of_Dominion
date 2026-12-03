@@ -55,6 +55,7 @@
 		"poi.shrine.altar": {"extends": "prop.rubble"},
 		"terrain.poi.lumber_camp": {"extends": "terrain.village.grass"},
 		"terrain.poi.ruined_watchtower": {"extends": "terrain.village.dirt"},
-		"terrain.poi.forgotten_shrine": {"extends": "terrain.village.dirt"}
+		"terrain.poi.forgotten_shrine": {"extends": "terrain.village.dirt"},
+		"terrain.poi.main_village.ground": {"texture": "res://assets/pixellab/maps/main_village/main_village_ground.png", "anchor": "top_left"}
 	}
 }

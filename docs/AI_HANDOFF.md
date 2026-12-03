@@ -228,3 +228,19 @@ two-process full-state relaunch passed. Harness 20/20: 18 intentional failures a
 returned exit 1. Documentation-only follow-up; no gameplay/RNG/schema/scene changes.
 Exact commands, historical hosted evidence and local Linux/Bash limitations:
 [`TESTING_AND_CI.md`](TESTING_AND_CI.md), 2026-11-06 record.
+
+## Main village ground map import — 2026-12-03 (Claude)
+
+- Branch: `art/main-village-ground-map` (art/data only).
+- Files changed: `game/assets/pixellab/maps/main_village/main_village_ground.png` (+ `.import`),
+  `game/data/maps/main_village_ground.json`, `game/data/visuals/visual_registry.json` (one new id,
+  `terrain.poi.main_village.ground`), `game/assets/pixellab/README.md`, `CHANGELOG.md`,
+  `docs/IMPLEMENTATION_STATUS.md`, this file.
+- Working behavior: unchanged. No scene or script references the new id or data file.
+- Tests: Godot 4.5.1 on Linux — import passed, 157 tests / 0 failed, smoke and relaunch passed.
+- Limitations: ground only (no objects, no bridge); the terrain grid in the JSON is derived from
+  the image by colour and is approximate on borders; not viewed in the running game.
+- Save/schema/determinism implications: none.
+- Owner decision recorded: POI maps use 16×16 px tiles, the world map 32×32 px.
+- Next smallest actionable change: decide whether the walkable village adopts this map (its
+  layout coordinates would need re-authoring against the 128×128 grid) before wiring it in.

@@ -1,6 +1,38 @@
 # Implementation status
 
-## Latest evidence — Stage 2 village gameplay, 2026-11-05
+## Latest evidence — main village ground map (art import only), 2026-12-03
+
+Branch `art/main-village-ground-map`. **Art and data only: no script, scene, save-schema or
+RNG change, and nothing in the game reads the new files yet.**
+
+Added:
+- `game/assets/pixellab/maps/main_village/main_village_ground.png` — 2048×2048 px, the Stage 1
+  (devastated) main village **ground only**: 128×128 tiles of 16 px, made in PixelLab from eight
+  chained terrain tilesets. No buildings, trees or props are drawn into it.
+- `game/data/maps/main_village_ground.json` — size, landmark rectangles (square, entrance,
+  river crossing, fields, four construction plots) and a per-tile terrain grid. The grid was
+  **derived from the image by colour**, so border tiles are approximate.
+- Visual id `terrain.poi.main_village.ground` in `game/data/visuals/visual_registry.json`.
+
+Tile sizes (owner decision, 2026-12-03): **POI maps such as the village use 16×16 px tiles; the
+world map uses 32×32 px.**
+
+Checks run on Linux with official Godot `4.5.1.stable.official.f62fdbde1`, from `game/`:
+
+| Executed check | Observed result |
+| --- | --- |
+| `bash run_tests.sh <godot>` | import passed; **157 tests, 0 failed** |
+| `bash tools/verify.sh smoke <godot>` | passed |
+| `bash check_relaunch.sh <godot>` | passed (slot restored identically across a restart) |
+
+**Not done / not verified:** the walkable village scene still uses the placeholder ground and
+its own layout (`data/village/village_layouts.json`), whose coordinates do not match this map.
+Wiring the map into the scene, collision from the terrain grid, and any on-screen check are
+open. The river has no bridge in the image (a bridge is an object, to be placed separately).
+The image was assembled from PixelLab's own renders of the map and checked pixel-for-pixel
+against an overlapping render; PixelLab's Godot export ZIP was not used.
+
+## Earlier evidence — Stage 2 village gameplay, 2026-11-05
 
 Branch `codex/stage2-village-gameplay`, base Claude Stage 1 `0e86cfc`.
 Project: `game/`; Windows engine observed as `4.5.1.stable.official.f62fdbde1`.
