@@ -1,0 +1,76 @@
+{
+  "transitions": [
+    {
+      "from": "worn packed dirt road, earthy brown, scattered small stones and faint wheel ruts, dark medieval fantasy, muted desaturated",
+      "to": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "fromId": 1,
+      "toId": 2,
+      "tilesetId": "17224806-0e44-4743-998e-ea9b9bafe225",
+      "transitionSize": 0
+    },
+    {
+      "from": "wet mud with gravel and small stones, dark earthy brown, dark medieval fantasy, muted",
+      "to": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "fromId": 3,
+      "toId": 2,
+      "tilesetId": "079b9f94-05b5-4207-bdde-25d7b98eb8de",
+      "transitionSize": 0
+    },
+    {
+      "from": "scorched burnt earth, black charcoal ash and grey cinders, dark medieval fantasy, muted",
+      "to": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "fromId": 4,
+      "toId": 2,
+      "tilesetId": "77a22ae7-7f82-4c77-8a38-2b6a3cad78ec",
+      "transitionSize": 0
+    },
+    {
+      "from": "plowed farmland soil, dark brown furrows in rows, neglected with a few weeds, dark medieval fantasy, muted",
+      "to": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "fromId": 5,
+      "toId": 2,
+      "tilesetId": "24531b38-ecb6-4b1d-a39c-117433cc10de",
+      "transitionSize": 0
+    },
+    {
+      "from": "dry dead trampled grass, yellowed olive and beige with bare dirt patches, dark medieval fantasy, muted",
+      "to": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "fromId": 6,
+      "toId": 2,
+      "tilesetId": "068be8eb-1907-4d9a-8159-88bbb2833256",
+      "transitionSize": 0
+    },
+    {
+      "from": "dark shaded forest floor, moss, fallen leaves, pine needles and roots, deep muted green-brown, dark medieval fantasy",
+      "to": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "fromId": 7,
+      "toId": 2,
+      "tilesetId": "3a2afa01-eb66-43d7-be51-ad6ff8316a73",
+      "transitionSize": 0
+    },
+    {
+      "from": "river water, muted deep blue with subtle ripples, dark medieval fantasy",
+      "to": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "fromId": 8,
+      "toId": 2,
+      "tilesetId": "a81c204e-01fc-4dac-ad4b-b8f6a42b4bee",
+      "transitionSize": 0.25
+    },
+    {
+      "from": "damaged old cobblestone paving, cracked weathered grey stones with dirt and moss in the gaps, dark medieval fantasy, muted",
+      "to": "natural meadow grass, muted forest green and olive, subtle tufts and variation, dark medieval fantasy, desaturated",
+      "fromId": 9,
+      "toId": 2,
+      "tilesetId": "09db2e8b-3b78-4c17-97bd-2e7be8a5d015",
+      "transitionSize": 0
+    },
+    {
+      "from": "worn packed dirt road, earthy brown, scattered small stones and faint wheel ruts, dark medieval fantasy, muted desaturated",
+      "to": "damaged old cobblestone paving, cracked weathered grey stones with dirt and moss in the gaps, dark medieval fantasy, muted",
+      "fromId": 1,
+      "toId": 9,
+      "tilesetId": "8a0588bf-d19a-4fa6-ad88-e13b339011a7",
+      "transitionSize": 0
+    }
+  ]
+}

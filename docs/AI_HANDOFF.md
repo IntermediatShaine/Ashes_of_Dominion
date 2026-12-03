@@ -234,3 +234,17 @@ two-process full-state relaunch passed. Harness 20/20: 18 intentional failures a
 returned exit 1. Documentation-only follow-up; no gameplay/RNG/schema/scene changes.
 Exact commands, historical hosted evidence and local Linux/Bash limitations:
 [`TESTING_AND_CI.md`](TESTING_AND_CI.md), 2026-11-06 record.
+
+## PixelLab main village ground map import — 2026-12-03 (Claude)
+
+- Branch: `art/main-village-pixellab-map` (replaces the closed PR #16, which carried a stitched image instead of the real export).
+- Files changed: `game/assets/pixellab/maps/main_village/**` (PixelLab Godot export, paths rebased),
+  `game/tests/integration/test_main_village_map.gd`, `game/assets/pixellab/README.md`,
+  `CHANGELOG.md`, `docs/IMPLEMENTATION_STATUS.md`, this file.
+- Working behavior: unchanged. No game scene or script references the map.
+- Tests: Godot 4.5.1 on Linux — import passed; 159 tests before, 161 after, 0 failed; smoke and relaunch passed.
+- Limitations: not viewed on screen; 127×127 tiles; ground only; not tried in an exported build.
+- Save/schema/determinism implications: none.
+- Owner decision recorded: POI maps use 16×16 px tiles, the world map 32×32 px.
+- Next smallest actionable change: decide whether the walkable village adopts this map (its layout
+  coordinates would need re-authoring against the tile grid) before wiring it in.
